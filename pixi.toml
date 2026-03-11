@@ -1,0 +1,14 @@
+[workspace]
+authors = ["kunls <1921205274@qq.com>"]
+channels = ["conda-forge"]
+name = "word"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.14.0,<3.15"
+requests = ">=2.32.5,<3"
+python-dotenv = ">=1.1.1,<2"
+aiohttp = ">=3.9.0,<4"
